@@ -1,0 +1,74 @@
+[
+    {
+        "merged": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.10.2\\com.example.survivor.app-merged_res-66:\\drawable_icon_kinang.png.flat",
+        "source": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.10.2\\com.example.survivor.app-main-68:\\drawable\\icon_kinang.png"
+    },
+    {
+        "merged": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.10.2\\com.example.survivor.app-merged_res-66:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.10.2\\com.example.survivor.app-main-68:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.10.2\\com.example.survivor.app-merged_res-66:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.10.2\\com.example.survivor.app-main-68:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.10.2\\com.example.survivor.app-merged_res-66:\\drawable_iconbalo.png.flat",
+        "source": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.10.2\\com.example.survivor.app-main-68:\\drawable\\iconbalo.png"
+    },
+    {
+        "merged": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.10.2\\com.example.survivor.app-merged_res-66:\\drawable_nen1.png.flat",
+        "source": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.10.2\\com.example.survivor.app-main-68:\\drawable\\nen1.png"
+    },
+    {
+        "merged": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.10.2\\com.example.survivor.app-merged_res-66:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.10.2\\com.example.survivor.app-main-68:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.10.2\\com.example.survivor.app-merged_res-66:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.10.2\\com.example.survivor.app-main-68:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.10.2\\com.example.survivor.app-merged_res-66:\\drawable_llama.png.flat",
+        "source": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.10.2\\com.example.survivor.app-main-68:\\drawable\\llama.png"
+    },
+    {
+        "merged": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.10.2\\com.example.survivor.app-merged_res-66:\\drawable_iconbalo_removebg.png.flat",
+        "source": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.10.2\\com.example.survivor.app-main-68:\\drawable\\iconbalo_removebg.png"
+    },
+    {
+        "merged": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.10.2\\com.example.survivor.app-merged_res-66:\\drawable_nen3.jpg.flat",
+        "source": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.10.2\\com.example.survivor.app-main-68:\\drawable\\nen3.jpg"
+    },
+    {
+        "merged": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.10.2\\com.example.survivor.app-merged_res-66:\\drawable_icon_cuahang.png.flat",
+        "source": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.10.2\\com.example.survivor.app-main-68:\\drawable\\icon_cuahang.png"
+    },
+    {
+        "merged": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.10.2\\com.example.survivor.app-merged_res-66:\\drawable_khung_icon.png.flat",
+        "source": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.10.2\\com.example.survivor.app-main-68:\\drawable\\khung_icon.png"
+    },
+    {
+        "merged": "com.example.survivor.app-merged_res-66:/drawable_anhnen.png.flat",
+        "source": "com.example.survivor.app-main-68:/drawable/anhnen.png"
+    },
+    {
+        "merged": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.10.2\\com.example.survivor.app-merged_res-66:\\drawable_skinwaker.png.flat",
+        "source": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.10.2\\com.example.survivor.app-main-68:\\drawable\\skinwaker.png"
+    },
+    {
+        "merged": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.10.2\\com.example.survivor.app-merged_res-66:\\drawable_icon_nhiemvu.png.flat",
+        "source": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.10.2\\com.example.survivor.app-main-68:\\drawable\\icon_nhiemvu.png"
+    },
+    {
+        "merged": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.10.2\\com.example.survivor.app-merged_res-66:\\drawable_icon_batdau.png.flat",
+        "source": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.10.2\\com.example.survivor.app-main-68:\\drawable\\icon_batdau.png"
+    },
+    {
+        "merged": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.10.2\\com.example.survivor.app-merged_res-66:\\drawable_llama_main.png.flat",
+        "source": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.10.2\\com.example.survivor.app-main-68:\\drawable\\llama_main.png"
+    },
+    {
+        "merged": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.10.2\\com.example.survivor.app-merged_res-66:\\drawable_nen2.png.flat",
+        "source": "C:\\Users\\LENOVO\\.gradle\\daemon\\8.10.2\\com.example.survivor.app-main-68:\\drawable\\nen2.png"
+    }
+]

@@ -1,0 +1,21 @@
+R_DEF: Internal format may change without notice
+local
+drawable anhnen
+drawable ic_launcher_background
+drawable icon_batdau
+drawable icon_cuahang
+drawable icon_kinang
+drawable icon_nhiemvu
+drawable iconbalo
+drawable iconbalo_removebg
+drawable khung_icon
+drawable llama
+drawable llama_main
+drawable nen1
+drawable nen2
+drawable nen3
+drawable skinwaker
+id main
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_round
